@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.idea/
+.vscode/
+*.swp
+
+# data is downloaded or built by the scripts
+/data/
+
+# tests (local only)
+/tests/
+
+# archived files (local only)
+/.archive/
+
+# remote harness (local only)
+/.remote/
